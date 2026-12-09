@@ -1,0 +1,16 @@
+id,customer_id,customer_name,product_name,quantity,unit_price,order_date
+1,101,Abebe Kebede,iPhone 15,1,95000,2026-11-02
+2,101,Abebe Kebede,AirPods Pro,2,18000,2026-11-05
+3,101,Abebe Kebede,Logitech Mouse,1,1500,2026-11-20
+4,102,Sara Tadesse,Samsung 29,1,32000,2026-11-03
+5,102,Sara Tadesse,JBL Speaker,1,7500,2026-11-12
+6,103,Dawit Alemu,Samsung 29,2,32000,2026-11-04
+7,103,Dawit Alemu,HP EliteBook,1,78000,2026-11-15
+8,103,Dawit Alemu,Logitech Mouse,3,1500,2026-11-15
+9,103,Dawit Alemu,Canon Printer,1,21000,2026-11-28
+10,104,Hana Girma,Samsung Galaxy S24,1,88000,2026-11-06
+11,104,Hana Girma,AirPods Pro,1,18000,2026-11-06
+12,105,Yonas Bekele,Lenovo ThinkPad,1,82000,2026-11-09
+13,105,Yonas Bekele,Dell Monitor 24,2,24000,2026-11-18
+14,106,Meron Haile,Samsung 29,1,32000,2026-11-21
+15,106,Meron Haile,JBL Speaker,2,7500,2026-11-25
