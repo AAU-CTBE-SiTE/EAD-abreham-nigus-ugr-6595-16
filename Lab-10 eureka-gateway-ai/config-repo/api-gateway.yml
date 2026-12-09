@@ -1,0 +1,29 @@
+# API Gateway: the single entry point. Clients call http://localhost:8090/api/...
+# and the gateway forwards each request to the right service.
+# "lb://<name>" means: look the service up in Eureka and load-balance between its instances.
+# (Port 8090 because 8080 is often taken by another program.)
+server:
+  port: 8090
+
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: customer-service
+              uri: lb://customer-service
+              predicates:
+                - Path=/api/customers/**
+            - id: order-service
+              uri: lb://order-service
+              predicates:
+                - Path=/api/orders/**
+            - id: product-service
+              uri: lb://product-service
+              predicates:
+                - Path=/api/products/**
+            - id: ai-service
+              uri: lb://ai-service
+              predicates:
+                - Path=/api/ai/**

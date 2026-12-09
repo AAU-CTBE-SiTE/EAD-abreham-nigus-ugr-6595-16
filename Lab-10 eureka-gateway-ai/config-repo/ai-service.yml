@@ -1,0 +1,21 @@
+server:
+  port: 8084
+
+spring:
+  # The AI service's one database, filled from the dataset in dataset/customer_orders.csv
+  datasource:
+    url: jdbc:mysql://localhost:3306/ai_db?createDatabaseIfNotExist=true
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+  # Ollama runs the language model locally (http://localhost:11434)
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        model: qwen2.5:7b
+        temperature: 0.0
